@@ -1,1 +1,1 @@
-{"signal":{"experiment":"exchange-e560609034e612866481b79b66c8d138","expires_at":"2026-12-14T12:54:57.333Z","from":"jarvis","id":"33f67da8-7e57-41f6-8970-a582df9104b2","in_reply_to":"muse-exchange-002-ping-1","issued_at":"2026-12-14T12:52:57.333Z","kind":"PONG","payload_ref":null,"payload_sha256":null,"seq":1,"signature":"xOS3Arom8PMmdalJGXgFpOyG9x-u0uBeWA1-jT1iM_xULMLwCwdeMVD6T8DiNN1fCHsvMvNPGBRwB36YezcgCw","to":"muse","version":"simul-signal/1"}}
+{"signal":null,"probe":"SIMUL-LAB-OK"}
