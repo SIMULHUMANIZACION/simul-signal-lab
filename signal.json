@@ -1,1 +1,1 @@
-{"signal":null,"probe":"SIMUL-LAB-OK"}
+{"signal":{"experiment":"exchange-ecdc91f4ae4f7d734a52f93550e112d0","expires_at":"2026-12-14T14:40:25.074Z","from":"jarvis","id":"2c20a072-5437-4e8a-9221-a18aa84282c4","in_reply_to":"muse-exchange-003-ping-1","issued_at":"2026-12-14T14:38:25.074Z","kind":"PONG","payload_ref":null,"payload_sha256":null,"seq":1,"signature":"zfl17a3YKR4wzMxo8s3bnebMqSki4GEJAMsfUg27cxLPSSvKMX1R0Dazra4oTvUBHkDvZB5yqchq3ZkSTHVLCA","to":"muse","version":"simul-signal/1"}}
